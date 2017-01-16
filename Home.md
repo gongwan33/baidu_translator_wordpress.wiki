@@ -2,4 +2,4 @@ BaiDu Translator is a WordPress plugin which can translate your site in many lan
 
 This WordPress plugin is created by JoyBin, Inc. If you have any question or suggestion, welcome to send E-mail to wagner@joybin.cn or [click here](http://www.joybin.cn/联系我们/) to contact us.
 
-![LOGO](http://www.joybin.cn/wp-content/uploads/2016/12/joybin_logo_new-200x200.png)
+![LOGO](http://www.joybin.cn/wp-content/uploads/2016/12/joybin_logo_new-250x250.png)
