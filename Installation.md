@@ -4,6 +4,7 @@
 4. You can use shortcode or widge to add BaiDu Translator to your page.
     * Shotcode: Add [baidu_translator] to the place you want insert this plugin. Or click 'Translator' button and choose 'Insert plugin' when editing the posts and pages.
       For Example:
+
      `<html>
       <body>
       <div>
