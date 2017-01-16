@@ -6,7 +6,7 @@
       For Example:
      `<html>
       <body>
-          <div>
+      <div>
           <h>Supper Site</h>
 	          <ul>
 		          <li>HOME</li>
@@ -17,6 +17,4 @@
       </body>
       </html>`
     * Widget: Config the widget in Appearance->Widget->BaiDu Translator to add the plugin to the specific part of your page.
-5. Set 'no translate' area. Please wrap the content you don't want to translate with the wrapper [notranslate][/notranslate] to tell the plugin not to translate the specific content.
-    For Example:
-	[notranslate]THE CONTENT YOU DON'T WANT TO TRANSLATE[/notranslate]
+5. Set 'no translate' area. Please wrap the content you don't want to translate with the wrapper [notranslate][/notranslate] to tell the plugin not to translate the specific content. For Example: `[notranslate]THE CONTENT YOU DON'T WANT TO TRANSLATE[/notranslate]`
