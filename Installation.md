@@ -4,7 +4,7 @@
 4. You can use shortcode or widge to add BaiDu Translator to your page.
     * Shotcode: Add [baidu_translator] to the place you want insert this plugin. Or click 'Translator' button and choose 'Insert plugin' when editing the posts and pages.
       For Example:
-      <html>
+     `<html>
       <body>
           <div>
           <h>Supper Site</h>
@@ -15,7 +15,7 @@
 		      </ul>
           </div>
       </body>
-      </html>
+      </html>`
     * Widget: Config the widget in Appearance->Widget->BaiDu Translator to add the plugin to the specific part of your page.
 5. Set 'no translate' area. Please wrap the content you don't want to translate with the wrapper [notranslate][/notranslate] to tell the plugin not to translate the specific content.
     For Example:
