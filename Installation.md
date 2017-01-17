@@ -1,8 +1,8 @@
 1. Upload the plugin files to the `/wp-content/plugins/baidu-translator` directory, or install the plugin through the WordPress plugins screen directly.
 2. Activate the plugin through the 'Plugins' screen in WordPress.
 3. Use the Settings->BaiDu Translator screen to configure the plugin.
-4. You can use shortcode or widge to add BaiDu Translator to your page.
-    * Shotcode: Add [baidu_translator] to the place you want insert this plugin. Or click 'Translator' button and choose 'Insert plugin' when editing the posts and pages.
+4. You can use shortcode or widget to add BaiDu Translator to your page.
+    * Shortcode: Add [baidu_translator] to where you want to insert this plugin. Or click the 'Translator' button and choose 'Insert plugin' when editing the posts and pages.
 
       For Example:
 
