@@ -1,4 +1,4 @@
-__How can I get the AppId and Key?__
+__How can I get the AppID and Key?__
 
 You can register for Baidu developer at http://api.fanyi.baidu.com. After that you can find your AppID and Key in '管理控制台' panel. Or just leave it blank to use default AppID and Key.
 
