@@ -20,7 +20,7 @@
 
       &lt;li&gt;ABOUT US&lt;/li&gt;
 
-      &lt;li&gt;<?php echo do_shortcode('baidu_translator')?>&lt;/li&gt;
+      &lt;li&gt;<?php echo do_shortcode('[baidu_translator]')?>&lt;/li&gt;
 
       &lt;/ul&gt;
 
